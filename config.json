@@ -3,5 +3,12 @@
   "change_calculator": "https://react-change-calculator-peach.vercel.app/",
   "mortgage_calculator": "https://react-mortgage-calculator-olive.vercel.app/",
   "top_spots": "https://react-san-diego-top-spots-swart.vercel.app/",
-  "vstda": "https://react-advanced-todo-list-snowy.vercel.app/"
+  "vstda": "https://react-advanced-todo-list-snowy.vercel.app/",
+  "web102_change_calculator": "https://js-change-calculator.vercel.app/",
+  "web102-top-spots": "https://js-san-diego-top-spots.vercel.app/",
+  "react100-hackathon": "https://react100-incident-geolocator-hackat.vercel.app/",
+  "node101-express-server": "https://express-server-2rof.onrender.com/",
+  "node101-movie-finder-data": "https://node101-movie-finder-data-29ql.onrender.com/",
+  "node101-log-all-the-things": "https://log-all-the-things-re5u.onrender.com/",
+  "node101-vstda-api": "https://node101-vstda-api-296v.onrender.com/"
 }
