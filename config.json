@@ -1,7 +1,7 @@
 {
-  "first_app": "",
-  "change_calculator": "",
-  "mortgage_calculator": "",
-  "top_spots": "",
-  "vstda": ""
+  "first_app": "https://astro-weight-calculator-mu.vercel.app/",
+  "change_calculator": "https://react-change-calculator-peach.vercel.app/",
+  "mortgage_calculator": "https://react-mortgage-calculator-olive.vercel.app/",
+  "top_spots": "https://react-san-diego-top-spots-swart.vercel.app/",
+  "vstda": "https://react-advanced-todo-list-snowy.vercel.app/"
 }
